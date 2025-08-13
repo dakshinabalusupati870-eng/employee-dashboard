@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Employee Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Employee Dashboard</h1>
+        <button id="theme-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <section class="profile">
+        <img src="WhatsApp Image 2025-08-13 at 20.15.29_22547b45.jpg" alt="Employee Photo">
+        <h2>ramu </h2>
+        <p>Software Engineer</p>
+        <p>Email: ramu.com</p>
+    </section>
+
+    <section class="projects">
+        <h2>Assigned Projects</h2>
+        <table>
+            <tr><th>Project</th><th>Status</th></tr>
+            <tr><td>Website Revamp</td><td><button class="done-btn">Mark Done</button></td></tr>
+            <tr><td>API Integration</td><td><button class="done-btn">Mark Done</button></td></tr>
+            <tr><td>Testing Automation</td><td><button class="done-btn">Mark Done</button></td></tr>
+        </table>
+    </section>
+
+    <section class="progress-section">
+        <h2>Task Completion</h2>
+        <div class="progress-bar"><div id="progress"></div></div>
+        <p id="progress-text">0% Completed</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
